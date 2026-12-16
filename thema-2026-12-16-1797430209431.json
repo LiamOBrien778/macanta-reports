@@ -1,0 +1,269 @@
+{
+  "company_name": "Thema",
+  "icp_rag": "red",
+  "prod_rag": "red",
+  "sales_rag": "red",
+  "coll_rag": "red",
+  "mc_rag": "red",
+  "exec_summary": "Finn, your funding round brought genuine credibility through trade press coverage and public support from Ted Seides, but beyond that event there is very little visible evidence of who you are targeting, what problem you solve for them, or how a prospect would buy from you. Your own form answers, rating sales process establishment and buying clarity at 2 out of 10 and confirming no sales team and no named methodology, point to the same early stage picture as the public research. Your stated opportunity of breaking into mid cap private equity funds in the UK and US was not reflected in any public material reviewed. Your presence is currently carried almost entirely by your own and your co founder's LinkedIn profiles and the funding announcement itself.",
+  "focus": [
+    {
+      "h4": "Define your beachhead segment publicly",
+      "p": "Your stated opportunity is mid cap private equity funds in the UK and US, but none of the public material about your business reflects this specific segment. Narrowing and testing this definition, then making it visible, would give you a sharper story to take into that market."
+    },
+    {
+      "h4": "Build a basic sales process before you hire into it",
+      "p": "Your own scores on sales process establishment and buying process clarity were both 2 out of 10, and you confirmed there is no sales team and no process for uncovering customer pain points. Putting a simple, repeatable discovery process in place now would give any future commercial hire a starting point."
+    },
+    {
+      "h4": "Create visible proof of your proposition",
+      "p": "No website content was accessible during this research, and no pricing, case studies or sample content were found publicly. Building out a small set of public facing proof points would support the outreach you are planning into mid cap private equity funds."
+    }
+  ],
+  "icp_data": [
+    {
+      "label": "1",
+      "title": "Customer Clarity",
+      "body1": "No website content accessible,",
+      "body2": "press describes investors only, no segment",
+      "q": "Is it clear who your ideal customers are from your online presence?",
+      "h4": "Segment and geography not visible publicly",
+      "p": [
+        "No content from your website was accessible for review as part of this diagnostic, so no assessment could be made of how your own site describes your ideal customer. Elsewhere online, coverage of your funding round describes you as \"a portfolio expansion infrastructure platform for private equity investors\" (fintech.global, February 2026), and a further article describes you as \"a London, UK based company building portfolio expansion infrastructure\" (SaaS News). Your LinkedIn profile describes the product as showing \"investment firms where to play, which shifts matter and where,\" and your co founder's LinkedIn profile describes it as \"AI infrastructure for understanding markets.\" Across these sources, the consistent reference point is private equity investors and investment firms generally. None of the public material found distinguishes between fund sizes, investor types such as mid cap funds, or geography. Your stated opportunity of breaking into more mid cap private equity funds in the UK and US was not found reflected in any of the public descriptions reviewed. No segmented content, sector pages or geography specific journeys were identified."
+      ]
+    },
+    {
+      "label": "2",
+      "title": "Problem Depth",
+      "body1": "Descriptions cover product only,",
+      "body2": "no named business challenge found",
+      "q": "Do you understand deeply the business challenges your customers are trying to solve?",
+      "h4": "Problem articulation stays conceptual",
+      "p": [
+        "The public descriptions found of your business focus on what the product is rather than the specific business problem it solves for private equity investors. Coverage of your funding round describes you as \"portfolio expansion infrastructure\" (fintech.global, SaaS News) without detailing the challenge this addresses for a fund or its portfolio companies. Your LinkedIn profile describes the product showing investors \"where to play, which shifts matter and where,\" and a LinkedIn post from a third party describes it as \"a contextual AI infrastructure layer designed to help investors understand market\" dynamics. These descriptions remain at the level of what the product does conceptually, rather than naming a specific business challenge and the consequence of not addressing it. No case studies, problem statements or named use cases were found in the research. Your form submission states that understanding product market fit is your biggest obstacle to growth, consistent with the absence of a clearly defined customer problem in the public material reviewed."
+      ]
+    },
+    {
+      "label": "3",
+      "title": "Team Alignment",
+      "body1": "Founders messaging consistent,",
+      "body2": "no sales team exists to assess",
+      "q": "Are your sales and marketing teams aligned around the same customer?",
+      "h4": "Founder messaging consistent, no sales function to test",
+      "p": [
+        "The messaging used by your two named founders is broadly consistent with each other and with press coverage of the business. Your LinkedIn profile describes the product as showing investment firms \"where to play, which shifts matter and where,\" and your co founder, listed as Chief Technology Officer, describes the business on LinkedIn as \"building AI infrastructure for understanding markets.\" Both align with the description used in trade press coverage of your funding round as \"portfolio expansion infrastructure\" (fintech.global, SaaS News). Beyond this, no sales team exists to assess for alignment, which you confirmed directly in your form submission (\"no sales team at present\"). The company LinkedIn page returned no visible description or content in this research, so it was not possible to compare company level messaging against individual profiles. No marketing campaigns, webinars or related content were found that a sales function could be seen actively promoting or engaging with."
+      ]
+    },
+    {
+      "label": "4",
+      "title": "Commercial Hiring",
+      "body1": "No sales team confirmed,",
+      "body2": "founders have no commercial background",
+      "q": "Do you hire commercial people who can build credibility with your buyers?",
+      "h4": "No commercial hires found or confirmed",
+      "p": [
+        "You confirmed directly in your form submission that there is no sales team at present. No commercial hires, account executives or business development roles tied to this business were identified in the research. The two team members clearly associated with your business are both founders: you, as Co Founder and Chief Executive Officer, and your co founder as Chief Technology Officer, both based in Greater London according to their LinkedIn profiles. Neither profile describes a sales or commercial background; your co founder's profile is framed around building AI infrastructure, and your own profile is framed around the product vision rather than a commercial track record. No evidence was found of any hire with prior experience selling into private equity funds or investment firms, the segment named in your stated opportunity of breaking into more mid cap private equity funds in the UK and US."
+      ]
+    },
+    {
+      "label": "5",
+      "title": "Market Targeting",
+      "body1": "London presence only,",
+      "body2": "no UK or US specific targeting found",
+      "q": "Do you have a targeted approach for each market and geography you sell into?",
+      "h4": "No evidence of US presence despite stated US opportunity",
+      "p": [
+        "Your business is described in press coverage as a London, UK based company (SaaS News coverage of your $6.2 million funding round), and both named founders are listed as based in Greater London on their LinkedIn profiles. Your stated opportunity is to break into more mid cap private equity funds in the UK and US, but no evidence was found of a presence, planned presence or named hire based in the US. No content was found that calls out specific target markets or geographies on a site or channel basis, and no conference attendance, event presence or market specific content was identified in the research for either the UK or US market. No office location beyond London and no team members located outside the UK were found."
+      ]
+    }
+  ],
+  "prod_data": [
+    {
+      "label": "1",
+      "title": "Proposition Clarity",
+      "body1": "Mixed language across sources,",
+      "body2": "infrastructure, digital twin, AI layer",
+      "q": "Can your proposition be quickly and easily understood?",
+      "h4": "Core description consistent, framing language mixed",
+      "p": "Your website content was not accessible for review as part of this diagnostic, so the proposition as presented directly to visitors could not be assessed. Across the sources that were available, the core description used consistently is \"portfolio expansion infrastructure platform for private equity investors\" (fintech.global) and \"portfolio expansion infrastructure\" (SaaS News), which is a relatively plain description of the category. Other sources use more abstract language to describe the same product: your LinkedIn profile refers to building \"the digital twin of\" markets, and a third party LinkedIn post describes the business as \"building a contextual AI infrastructure layer.\" These different framings, infrastructure, digital twin, contextual AI layer, are not fully consistent with each other, and none were found explained in a single short statement that a non technical buyer could grasp quickly."
+    },
+    {
+      "label": "2",
+      "title": "Problem Solved",
+      "body1": "No named problem found,",
+      "body2": "no cost of inaction described",
+      "q": "Do your products solve clearly defined customer problems?",
+      "h4": "No specific customer problem articulated publicly",
+      "p": "No source found in this research sets out a specific customer problem and the consequence of not solving it. The descriptions available, \"portfolio expansion infrastructure\" (fintech.global, SaaS News) and showing investors \"where to play, which shifts matter and where\" (your LinkedIn profile), describe what the product does in broad terms rather than a named business problem, such as slow due diligence, missed market signals or inefficient portfolio monitoring. No case studies, worked examples or customer outcomes were found. No articulation of the cost or risk to a private equity fund of not using the product was identified in any source reviewed."
+    },
+    {
+      "label": "3",
+      "title": "Entry Point",
+      "body1": "No trial or sample found,",
+      "body2": "no gated entry point identified",
+      "q": "Is there a clear jumping off point for new customers?",
+      "h4": "No low barrier entry point found",
+      "p": "No website content was accessible for review, and no evidence was found anywhere in the research of a trial, demo, sample dataset or sample report gated by contact details. No low barrier entry engagement was described in any of the press coverage, LinkedIn posts or other material reviewed for this report. Information on this was neither provided directly through the form, nor is publicly visible."
+    },
+    {
+      "label": "4",
+      "title": "Upsell Path",
+      "body1": "Single product concept described,",
+      "body2": "no tiers or modules found",
+      "q": "Do you have clear upsell and cross sell opportunities within your offering?",
+      "h4": "No structured offering tiers found",
+      "p": "No information was found describing packages of work, additional modules or tiers of engagement beyond a single core product description. The sources available, including coverage of your funding round (fintech.global, SaaS News) and your LinkedIn profile, describe one product concept rather than a structured set of offerings. Information on this was neither provided directly through the form, nor is publicly visible."
+    },
+    {
+      "label": "5",
+      "title": "Pricing Alignment",
+      "body1": "No pricing information,",
+      "body2": "found in any source reviewed",
+      "q": "Is your pricing aligned to the value you create?",
+      "h4": "No pricing information found",
+      "p": "No pricing information was found in any source reviewed for this report. No website content was accessible to check for published pricing, and no press coverage, LinkedIn post or other material referenced cost, pricing structure or value delivered relative to price. Information on this was neither provided directly through the form, nor is publicly visible."
+    }
+  ],
+  "sales_data": [
+    {
+      "label": "1",
+      "title": "Process Visibility",
+      "body1": "No process described publicly,",
+      "body2": "self rated 2 out of 10",
+      "q": "Does your sales process have a clear beginning, middle and end?",
+      "h4": "No visible sales process, lowest self rating",
+      "p": "No website content was accessible for review, and no sales process, buying journey or stages were described in any of the public material found for this report. You rated sales process establishment at the lowest end of the scale in your form submission, and confirmed there is no sales team at present. No collateral describing a buying journey was provided or found publicly."
+    },
+    {
+      "label": "2",
+      "title": "Buyer Alignment",
+      "body1": "External clarity rated lowest,",
+      "body2": "no process to compare to buyer",
+      "q": "Is your sales process designed around how customers buy rather than how you prefer to sell?",
+      "h4": "No process exists to assess against buyer behaviour",
+      "p": "You rated external buying process clarity at the lowest end of the scale in your form submission. No sales process was described in any public material reviewed, so it was not possible to assess whether a process reflects how mid cap private equity funds, your stated target buyer, typically make purchasing decisions. You confirmed there is no sales team at present, and when asked directly about your process for uncovering customer pain points, your form answer was \"no sales team at present.\""
+    },
+    {
+      "label": "3",
+      "title": "Team Usage",
+      "body1": "No sales team confirmed,",
+      "body2": "internal clarity rated lowest",
+      "q": "Is your team aligned around the same sales process?",
+      "h4": "No team exists to be aligned",
+      "p": "In your form submission, when asked about your process for uncovering customer pain points, you answered \"no sales team at present.\" You also rated internal buying process clarity at the lowest end of the scale. No public material was found describing a sales process, discovery approach or team alignment around one."
+    },
+    {
+      "label": "4",
+      "title": "Repeatability",
+      "body1": "No sales team to test,",
+      "body2": "repeatability across business",
+      "q": "Is your sales process repeatable across the business?",
+      "h4": "No team or process exists to be repeatable",
+      "p": "You confirmed in your form submission that there is no sales team at present, so there is no team across which a sales process could currently be shown as repeatable. No public material describes a sales process operating across different client types or geographies."
+    },
+    {
+      "label": "5",
+      "title": "Methodology Used",
+      "body1": "Form answer confirms no,",
+      "body2": "named methodology in use",
+      "q": "Do you use a particular selling system or methodology?",
+      "h4": "No named methodology reported",
+      "p": "In your form submission, when asked whether you use a selling system or methodology, you answered \"no.\" No specific named methodology, such as MEDDIC, Challenger or SPIN Selling, was referenced in your answer, and no general consultative or structured internal approach was described either."
+    }
+  ],
+  "coll_data": [
+    {
+      "label": "1",
+      "title": "Public Collateral",
+      "body1": "No website content found,",
+      "body2": "press and LinkedIn only sources",
+      "q": "How targeted towards your ideal customer is your publicly available collateral?",
+      "h4": "No published collateral identified",
+      "p": "No website content was accessible for review as part of this diagnostic, so no published collateral such as brochures, one pagers or landing pages could be assessed directly. The public material found about your business consists of press coverage of your funding round (fintech.global, SaaS News) and LinkedIn posts and profiles, none of which function as sales collateral aimed at a private equity buyer. No case studies, papers or sector specific content were found."
+    },
+    {
+      "label": "2",
+      "title": "Private Collateral",
+      "body1": "No pitch deck provided,",
+      "body2": "assessment based on public material",
+      "q": "How targeted towards your ideal customer is the pitch deck or collateral you shared directly with us?",
+      "h4": "No private collateral submitted",
+      "p": "No private collateral, such as a pitch deck or sales deck, was provided as part of this diagnostic. This answer is based on the publicly available material only, which, as set out elsewhere in this report, does not include collateral of the kind this question assesses."
+    },
+    {
+      "label": "3",
+      "title": "Revenue Support",
+      "body1": "No assets found,",
+      "body2": "no calls to action identified",
+      "q": "Does every asset support revenue generation rather than simply provide information?",
+      "h4": "No assets found to assess for calls to action",
+      "p": "No assets, website pages or documents were found in the research that could be assessed for calls to action or next steps. The material available, consisting of press articles about your funding round and LinkedIn posts, is informational in nature and was not found to include a call to action directed at a prospective customer."
+    },
+    {
+      "label": "4",
+      "title": "Localisation",
+      "body1": "London referenced only,",
+      "body2": "no UK or US specific content",
+      "q": "How localised is your collateral towards your target markets?",
+      "h4": "No market specific localisation found",
+      "p": "No collateral localised to the UK or US markets was found. Press coverage of your funding round (fintech.global, SaaS News) refers to you as a London, UK based company, but no market specific examples, case studies or language localisation were identified for either the UK or US, despite the US being named in your stated opportunity of breaking into more mid cap private equity funds in the UK and US."
+    },
+    {
+      "label": "5",
+      "title": "Message Consistency",
+      "body1": "Press and LinkedIn aligned,",
+      "body2": "limited range of formats checked",
+      "q": "Is your messaging consistent across presentations, proposals and marketing materials?",
+      "h4": "Consistent core language across limited sources",
+      "p": "Across the limited public material available, the core description of your business is used with reasonable consistency. Two separate press articles covering your funding round use near identical language, \"portfolio expansion infrastructure\" (fintech.global and SaaS News), and your LinkedIn profile and your co founder's LinkedIn profile both describe the product in terms of understanding markets and investment decisions. No presentations, proposals or blog content were found to compare against this, so this assessment is based only on press coverage and LinkedIn profile language rather than a fuller set of formats."
+    }
+  ],
+  "mc_data": [
+    {
+      "label": "1",
+      "title": "Channel Use",
+      "body1": "LinkedIn and press only,",
+      "body2": "no events or community found",
+      "q": "Are you leveraging the most appropriate channels to reach your ideal customers?",
+      "h4": "Channel presence limited to LinkedIn and press",
+      "p": "The channels identified in the research for your business are LinkedIn, where you and your co founder have individual profiles and a company page exists, and trade press coverage of your funding round (fintech.global, SaaS News). No webinars, events, podcast appearances, YouTube content or published blog content specific to your business were found. No evidence was found of you or your co founder running or being prominently involved in an industry community, association or networking group connected to private equity."
+    },
+    {
+      "label": "2",
+      "title": "Leadership Picture",
+      "body1": "Consistent core story,",
+      "body2": "limited to funding event sources",
+      "q": "How much of a clear picture can a prospect develop of your business and your leadership before they reach out?",
+      "h4": "Consistent but narrow leadership picture",
+      "p": "A prospect researching your business before reaching out would find a consistent core story across a small number of sources. Press coverage of your funding round describes you as building \"portfolio expansion infrastructure\" for private equity investors (fintech.global, SaaS News), and your LinkedIn profile and your co founder's LinkedIn profile use consistent language around understanding markets and investment decisions. Ted Seides publicly congratulated you on the funding round in a LinkedIn post, describing Thema as one of three strategic investments made by his fund, adding a further point of third party validation. Beyond these sources, no website content was accessible, and no additional leadership profiles, interviews or sustained content were found."
+    },
+    {
+      "label": "3",
+      "title": "Campaign Execution",
+      "body1": "Activity centred on funding event,",
+      "body2": "no sustained campaign found",
+      "q": "How well are you executing multi channel campaigns driving clarity of message, continuity of story and purpose of the business?",
+      "h4": "Activity concentrated around a single funding event",
+      "p": "The public material found for your business is concentrated around a single event, the announcement of your funding round, covered by two trade publications (fintech.global, SaaS News) and marked by LinkedIn posts from you and third parties including Ted Seides. No evidence was found of an ongoing or sustained campaign across channels beyond this, and no further touchpoints were identified that build on or continue this story."
+    },
+    {
+      "label": "4",
+      "title": "Engagement Signals",
+      "body1": "No quantitative metrics found,",
+      "body2": "limited qualitative signals identified",
+      "q": "What level of engagement are you seeing across all of your channels?",
+      "h4": "No quantitative engagement data available",
+      "p": "No quantitative engagement figures, such as post reactions, follower counts or article read numbers, were available in the research for your LinkedIn activity, company page or press coverage. The qualitative signals found include a public congratulatory LinkedIn post from Ted Seides describing Thema as one of three strategic investments made by his fund, and pickup of your funding announcement by two fintech trade publications (fintech.global, SaaS News). Beyond these signals, no further evidence of engagement across channels was found."
+    },
+    {
+      "label": "5",
+      "title": "Funnel Touch Points",
+      "body1": "No contact points found,",
+      "body2": "no calls to action identified",
+      "q": "Are there relevant and publicly available touch points for prospects to engage with to fall into your sales funnel?",
+      "h4": "No public touch points identified",
+      "p": "No website content was accessible to assess for contact forms, demo requests or other entry points. No LinkedIn company page content, posts with calls to action, or other social channels were found that invite a prospect to take a next step. The material identified, press coverage of your funding round and LinkedIn posts marking the announcement, does not include a described touchpoint for a prospect to engage further."
+    }
+  ],
+  "password": "Thema2026"
+}
