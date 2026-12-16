@@ -1,0 +1,279 @@
+{
+  "company_name": "TenderAlpha",
+  "icp_rag": "amber",
+  "prod_rag": "amber",
+  "sales_rag": "red",
+  "coll_rag": "amber",
+  "mc_rag": "amber",
+  "exec_summary": "Martin, your investor presentation shows strong underlying traction, named clients including Moody's Analytics, FactSet, Point72 and Citadel, and clear customer segmentation, but this is not reflected in your public website or LinkedIn presence, which describe TenderAlpha in general terms. Your sales process scored red overall, with sales described as entirely founder led, no named methodology and no documented pain point discovery process, which makes it harder to test your stated uncertainty between going deeper into hedge funds or broadening into a platform. Your target customer profiling, productisation, collateral and multi-channel presence all landed in amber, showing real strengths such as your Head of Sales hire and Neudata London Data Summit sponsorship alongside gaps including no published pricing and a YouTube channel dormant since 2022. Your stated opportunity to expand into the US and UK currently rests on early, fragmented steps rather than a resourced market entry plan.",
+  "focus": [
+    {
+      "h4": "Build and document a repeatable sales process",
+      "p": "Your sales process scored red across most of this diagnostic, and by your own account sales remain entirely founder led with no defined methodology or pain point discovery process. As you grow your commercial team, a documented process would also give you a structured way to test your two strategic options, deeper into hedge funds or broader into platform use cases, with real buyer evidence rather than internal debate."
+    },
+    {
+      "h4": "Bring your public commercial story in line with your private one",
+      "p": "The segmentation, differentiation and client proof points in your investor presentation are considerably stronger than what is currently visible on your website, LinkedIn and other public channels. Surfacing named clients, segment specific problem framing and a clearer proposition publicly would strengthen your position with customers, partners and future investors alike."
+    },
+    {
+      "h4": "Resource your UK and US expansion deliberately before scaling it further",
+      "p": "The current footprint in your target markets, one North American hire, one London event, and a UK entity still planned, is a starting point rather than a market entry plan. Deciding whether hedge funds or the broader platform is the priority, as referenced in your stated obstacle, would also help you determine where UK and US commercial resource should be concentrated first."
+    }
+  ],
+  "icp_data": [
+    {
+      "label": "1",
+      "title": "Customer Clarity",
+      "body1": "Segments named on about us page,",
+      "body2": "not elaborated across the wider site",
+      "q": "Is it clear who your ideal customers are from your online presence?",
+      "h4": "Segmentation exists but is thin online",
+      "p": [
+        "Your about us page names three customer types directly, describing TenderAlpha as providing \"global government contracts and G2B supply chain data to investors, credit rating agencies, and vendors worldwide\" (tenderalpha.com/about-us). Your platform page describes delivery options (web app, API, data feeds, Snowflake) rather than who each is designed for (tenderalpha.com/platform). Your homepage meta description positions TenderAlpha as unifying \"government contracts, trade flows, corporate data, and supply chain intelligence into one global market intelligence platform\" without naming specific buyer types (tenderalpha.com). Your LinkedIn company page describes TenderAlpha as \"a single source of truth for government contracts, trade flows, shipping activity, and company intelligence,\" which is also general rather than segment specific.",
+        "Elsewhere online, your client base is visible through press: the November 2026 PR Newswire announcement of your data agreement with Accrete names federal defence and civilian agency customers as the end beneficiaries of the partnership, and The Economist's August 2026 feature cites your government contracts data in an analysis of allied government reliance on American suppliers. Neither of these describes your own target customer base directly; they show third party use cases rather than your own segmentation.",
+        "The investor presentation you shared defines three buyer groups in detail (data and ratings providers, investment funds, and corporate, government and academia buyers), each with distinct value propositions. This level of segmentation was not found replicated on the public website or LinkedIn presence reviewed."
+      ]
+    },
+    {
+      "label": "2",
+      "title": "Problem Understanding",
+      "body1": "Deep segment framing lives in the deck,",
+      "body2": "not surfaced on the public website",
+      "q": "Do you understand deeply the business challenges your customers are trying to solve?",
+      "h4": "Strong internal framing, limited public evidence",
+      "p": [
+        "Your investor presentation sets out detailed, segment specific problem framing: for investment funds, it describes \"alpha generation from trade driven signals ahead of earnings surprises, geopolitical events and sector disruption\" and \"deal sourcing, benchmarking and revenue estimation for private market funds\"; for ratings and data providers, it describes embedding your data into their own distributed products and filling coverage gaps in Chinese and Russian sourced data. This framing was not found replicated on your public website based on the pages reviewed.",
+        "Two public sources point to real world problem solving: the PR Newswire announcement of your November 2026 data agreement with Accrete states the relationship gives \"defense and civilian agency customers greater insight to protect the Defense Industrial Base and the critical supply chains,\" and The Economist's August 2026 feature uses your government contracts data to analyse allied governments' reliance on American suppliers. Both demonstrate your data being applied to a specific business problem, though these are third party accounts rather than your own published articulation of customer challenges.",
+        "Your blog (tenderalpha.com/blog) and whitepapers section (tenderalpha.com/whitepapers) are described as containing \"in depth research and analysis based on TenderAlpha data feeds,\" which could reasonably contain problem focused content, though the specific content of these pages was not available for review."
+      ]
+    },
+    {
+      "label": "3",
+      "title": "Sales & Marketing Alignment",
+      "body1": "Consistent themes across LinkedIn profiles,",
+      "body2": "limited visible campaign engagement",
+      "q": "Are your sales and marketing teams aligned around the same customer?",
+      "h4": "Consistent language, thin campaign evidence",
+      "p": [
+        "Your LinkedIn profile shows posts consistent with company page content: you posted about welcoming Tom Baskind to the team as \"Senior Business Development and North American representative,\" and about TenderAlpha's sponsorship of Neudata's London Data Summit 2024. Your company LinkedIn page has posted about the TenderAlpha MCP server going live, the G2B Multi-Tier Supply Chain Feed launch, and the Economist feature, describing the same government contracts, trade flow and company intelligence themes found on your website.",
+        "Dimitar Georgiev, described on his LinkedIn profile as Head of Sales & GTM at TenderAlpha, posted that \"TenderAlpha brings government contract awards, open tenders, imports and exports, and B2B relationships together for the companies you follow,\" closely mirroring language used in company page posts and your own posts. His profile headline also references \"REST API, MCP server and data feeds for trade, government contract and company data,\" consistent with the platform positioning described in your investor presentation.",
+        "Other team members found, including Kalina Stancheva (Marketing & Biz Dev Expert) and Daiana Danova (Business Development), have LinkedIn descriptions that repeat the general company description of TenderAlpha as a \"global data mining and analytics solution.\" Across the profiles reviewed, the themes of government contracts, trade data and B2B transactional intelligence are consistent. No evidence was found of sales team members reposting or promoting specific marketing campaigns such as webinars beyond the Neudata summit sponsorship."
+      ]
+    },
+    {
+      "label": "4",
+      "title": "Commercial Hiring",
+      "body1": "Head of Sales and NA hire in place,",
+      "body2": "limited visible sector pedigree beyond advisors",
+      "q": "Do you hire commercial people who can build credibility with your buyers?",
+      "h4": "Relevant hires made, depth unclear beyond advisors",
+      "p": [
+        "Your Head of Sales & GTM, Dimitar Georgiev, describes his role on LinkedIn around \"REST API, MCP server and data feeds for trade, government contract and company data,\" which reflects direct familiarity with your product set. Your recent hire, Tom Baskind, was introduced in your LinkedIn post as \"Senior Business Development and North American representative,\" indicating a dedicated commercial hire for the North American market referenced in your stated growth plans.",
+        "Your advisory board, set out in the investor presentation, includes Tony Pringle, former Head of Sales at Bureau van Dijk and Moody's Analytics, and Claude-Vincent Gillard, former Managing Director and Chief Production Officer at Bureau van Dijk, both of whom bring direct experience selling enterprise data to buyer types you target, including ratings and data groups. These individuals are listed as advisors and investors rather than active members of the commercial team.",
+        "Beyond these examples, the research available did not surface detailed prior sales or domain experience for other commercial team members, such as Kalina Stancheva (Marketing & Biz Dev Expert) or Daiana Danova (Business Development), whose LinkedIn descriptions largely restate the company's own positioning rather than a personal track record. Your target buyers include hedge funds, private equity and data and ratings majors named in your investor presentation, such as Moody's Analytics, FactSet, Point72 and Citadel."
+      ]
+    },
+    {
+      "label": "5",
+      "title": "Market Targeting",
+      "body1": "Early NA hire and one London event,",
+      "body2": "UK entity still described as planned",
+      "q": "Do you have a targeted approach for each market and geography you sell into?",
+      "h4": "Early steps rather than a market entry plan",
+      "p": [
+        "Your investor presentation lists a United States address (12020 Sunrise Valley Drive, Reston, VA) alongside your Sofia, Bulgaria headquarters, and states your parent entity is \"UK-registered (planned),\" indicating incorporation in the UK has not yet taken place. Your LinkedIn post welcoming Tom Baskind as \"Senior Business Development and North American representative\" is the clearest evidence found of a dedicated commercial hire in a target geography.",
+        "Your LinkedIn post referencing TenderAlpha's sponsorship of Neudata's London Data Summit 2024 shows a physical presence at a relevant industry event in the UK. Beyond this, other team members whose LinkedIn profiles reference London or UK locations, such as Kalina Stancheva (Queen Mary University of London) and Petar Terziev (The London School of Economics), appear to reference education history or past roles rather than current UK based positions at TenderAlpha.",
+        "No evidence was found of content produced in languages other than English, and no further conferences or events beyond the Neudata summit were identified. Your go to market channels, as set out in the investor presentation, include marketplaces such as FactSet, Snowflake, Neudata and Grist Mill Exchange; these are global or US and UK oriented distribution partners rather than geography specific sales operations of your own."
+      ]
+    }
+  ],
+  "prod_data": [
+    {
+      "label": "1",
+      "title": "Proposition Clarity",
+      "body1": "Positioning uses G2B, B2B, DaaS terms,",
+      "body2": "not expanded for first time readers",
+      "q": "Can your proposition be quickly and easily understood?",
+      "h4": "Clear in outline, jargon heavy in detail",
+      "p": "Your investor presentation describes TenderAlpha as a \"Global Alternative Data & DaaS Provider\" and states you provide \"the only entity-centric combined G2B and B2B transactional-level proprietary data.\" Your about us page describes TenderAlpha as providing \"global government contracts and G2B supply chain data to investors, credit rating agencies, and vendors worldwide\" (tenderalpha.com/about-us). Your homepage meta description states TenderAlpha \"unifies government contracts, trade flows, corporate data, and supply chain intelligence into one global market intelligence platform\" (tenderalpha.com). Across these sources, terms such as G2B, B2B, DaaS, entity resolution and ACV are used without being expanded or explained in plain language for a first time reader. Your platform page describes access routes (web app, API, data feeds, Snowflake) rather than explaining in a single sentence what problem the platform solves for a named type of buyer (tenderalpha.com/platform). Your LinkedIn company page description, \"a single source of truth for government contracts, trade flows, shipping activity, and company intelligence,\" is more accessible and avoids some of the acronyms used elsewhere."
+    },
+    {
+      "label": "2",
+      "title": "Problem Solution Fit",
+      "body1": "Strong segment framing in investor deck,",
+      "body2": "not replicated on the public website",
+      "q": "Do your products solve clearly defined customer problems?",
+      "h4": "Problem articulation strong internally, thin publicly",
+      "p": "Your investor presentation sets out specific, segment level problem statements, for example describing your data as enabling \"alpha generation from trade driven signals ahead of earnings surprises, geopolitical events and sector disruption\" for investment funds, and \"deal sourcing, benchmarking and revenue estimation for private market funds.\" For ratings and data providers, it describes \"unmatched coverage of Chinese and Russian and other sources from markets of strategic significance.\" The PR Newswire announcement of your November 2026 data agreement with Accrete describes the practical impact of your data for a named use case, stating the agreement gives \"defense and civilian agency customers greater insight to protect the Defense Industrial Base and the critical supply chains.\" The Economist's August 2026 feature applies your government contracts data to analyse allied governments' reliance on American suppliers, a further example of your data being used to answer a specific business question. This level of problem specific detail was not found replicated on the public website pages reviewed, where the about us and platform page descriptions describe the product and its delivery methods rather than the business impact of not having the data."
+    },
+    {
+      "label": "3",
+      "title": "Entry Point",
+      "body1": "Book a demo and whitepapers available,",
+      "body2": "no trial or sample dataset found",
+      "q": "Is there a clear jumping off point for new customers?",
+      "h4": "Demo request present, no trial mechanism found",
+      "p": "Your website includes a \"Book a demo\" call to action, referenced in the search result description for your homepage (tenderalpha.com). Your site also includes a whitepapers section described as containing \"in depth research and analysis based on TenderAlpha data feeds,\" available as \"fully readable HTML documents with complete citations and downloadable PDF reports\" (tenderalpha.com/whitepapers). No evidence was found of a free trial, a time limited sample of your platform, or a free sample dataset gated by contact details, which are typical entry points for data providers. Your investor presentation describes TenderAlpha Pro, launched in Q2 2026, as including features such as \"G2B Transaction Search and Interactive Analytics\" and \"Company Search and Interactive Analytics,\" but does not describe a trial or sample access mechanism for prospective customers evaluating the platform. Your go to market channels, as set out in the investor presentation, include listings on data marketplaces such as FactSet and Snowflake, which may offer their own sample or trial mechanisms, though this was not confirmed in the research available."
+    },
+    {
+      "label": "4",
+      "title": "Upsell Pathways",
+      "body1": "Four datasets licensed by segment,",
+      "body2": "expansion path not shown publicly",
+      "q": "Do you have clear upsell and cross-sell opportunities within your offering?",
+      "h4": "Modular product set, path to expansion unclear publicly",
+      "p": "Your investor presentation sets out four proprietary dataset categories (G2B Transactional Data, B2B Transactional Data, Supply Chain Data and Corporate Data) and shows how these are licensed by buyer segment, with a filled chip indicating a primary license and an outlined chip indicating secondary or lighter use for each segment. This structure shows a clear modular product set internally. Your platform page describes multiple access routes to the same underlying data: \"web app, API, data feeds, or Snowflake\" (tenderalpha.com/platform), which suggests customers could expand from one delivery method to another. Your investor presentation also describes TenderAlpha Pro, launched Q2 2026, as the start of a shift from data feed delivery toward platform and API/MCP access, with platform and API/MCP revenue targeted to grow from 7% to 58% of total revenue by 2030. The specific path a customer would take from an initial engagement to an expanded one, including what packages or modules are available and how a customer would request them, was not found described on the public website pages reviewed."
+    },
+    {
+      "label": "5",
+      "title": "Pricing Transparency",
+      "body1": "No published pricing found anywhere,",
+      "body2": "value differentiators not linked to price",
+      "q": "Is your pricing aligned to the value you create?",
+      "h4": "No published pricing identified",
+      "p": "No pricing information was found on your website or in any of the public sources reviewed. Your investor presentation includes average contract value figures, $224,481 for FY26 rising to $303,038 by FY28, and states committed revenue is built from multi-year contracts, but these are investor facing figures rather than published pricing for prospective customers. Your investor presentation does set out clear value differentiators by segment, for example stating your data offers \"unique combination on company ID level of G2B + B2B transactional data not available from any single competitor in a single product\" and \"unmatched coverage of Chinese and Russian and other sources from markets of strategic significance.\" Your competitor matrix slides also show TenderAlpha as the only vendor among the benchmarked competitors to offer combined G2B and B2B transactional data and ticker or company mapping. This value differentiation was not found translated into a published pricing structure, package tiers, or an explanation on the website of how price relates to the specific value delivered for a prospective customer evaluating the product independently."
+    }
+  ],
+  "sales_data": [
+    {
+      "label": "1",
+      "title": "Buying Journey",
+      "body1": "Only visible step is book a demo,",
+      "body2": "no published journey beyond that",
+      "q": "Does your sales process have a clear beginning, middle and end?",
+      "h4": "No published buying journey found",
+      "p": "No description of a buying journey, from first contact through to signed contract, was found on your website or in the investor presentation you shared. The only visible step for a prospective customer is a \"Book a demo\" call to action referenced on your homepage (tenderalpha.com). In the sales process information you provided, you stated that your process for uncovering customer pain points is \"No, sales are all founder led,\" which indicates sales activity is currently run directly by you rather than through a documented, multi stage process. Your investor presentation describes your go to market channels (direct enterprise sales, data marketplaces, and inbound channels) but does not set out the stages a prospective buyer moves through once they engage with your team. Your LinkedIn activity, including the post welcoming Tom Baskind as \"Senior Business Development and North American representative,\" confirms you are building out a commercial team, but no public evidence was found of a documented process this team follows."
+    },
+    {
+      "label": "2",
+      "title": "Buyer Centred Design",
+      "body1": "Marketplace distribution matches buyer habits,",
+      "body2": "direct sales remains founder led only",
+      "q": "Is your sales process designed around how customers buy rather than how you prefer to sell?",
+      "h4": "Marketplace channels match buyer habits, direct sales undefined",
+      "p": "Your investor presentation describes distribution through established data marketplaces that your target buyers already use to discover and evaluate data products, including FactSet, Neudata, Nomad Data, ExtractAlpha, BattleFin, CarbonArc and Snowflake for alternative and corporate data buyers, and Grist Mill Exchange, B/CORE and Dewey for government and academia buyers. This marketplace distribution model means prospects in these segments can encounter your data through platforms they already use, rather than only through a direct sales conversation with your team. For your direct enterprise sales motion, the sales process information you provided states that pain point discovery is \"No, sales are all founder led,\" without reference to a structured or staged approach matched to how your buyer segments typically evaluate and procure data products. Your investor presentation describes these three segments as having different primary data needs, for example ratings and data buyers focusing on supply chain and B2B transactional data, while investment funds use the full dataset, but no evidence was found that your direct sales process is adapted to reflect these different evaluation paths."
+    },
+    {
+      "label": "3",
+      "title": "Team Alignment",
+      "body1": "Sales process is founder led today,",
+      "body2": "no shared process evidenced publicly",
+      "q": "Is your team aligned around the same sales process?",
+      "h4": "Founder led, shared process not evidenced",
+      "p": "In the sales process information you provided, you stated that your process for uncovering customer pain points is \"No, sales are all founder led.\" This indicates that sales activity currently runs through you directly rather than through a documented process followed consistently by your wider commercial team, which your LinkedIn activity shows now includes a Head of Sales & GTM, Dimitar Georgiev, and a North American business development hire, Tom Baskind, introduced in your LinkedIn post as \"Senior Business Development and North American representative.\" No public evidence was found, such as published sales methodology content, training material referenced online, or multiple team members describing a consistent buyer journey, to indicate that a shared process is in use across these team members as the commercial team grows."
+    },
+    {
+      "label": "4",
+      "title": "Repeatability",
+      "body1": "Growing team, no documented process,",
+      "body2": "no evidence of consistency across segments",
+      "q": "Is your sales process repeatable across the business?",
+      "h4": "No evidence of a repeatable process in use",
+      "p": "The sales process information you provided states that pain point discovery is \"No, sales are all founder led,\" which describes a single person driven approach rather than one documented and repeated by multiple team members or across geographies. Your investor presentation shows your client base spans three distinct segments (data and ratings providers, investment funds, and corporate, government and academia buyers) across multiple countries, but does not describe whether the same sales approach is used to win and manage clients across these different segments and geographies. Your commercial team, as evidenced through LinkedIn, now includes a Head of Sales & GTM and a North American business development representative, alongside the founder led sales activity you described. No public evidence, such as consistent sales messaging from multiple team members describing the same process or stages, was found to confirm that a single repeatable process is currently followed across this growing team."
+    },
+    {
+      "label": "5",
+      "title": "Selling Methodology",
+      "body1": "No named methodology currently used,",
+      "body2": "pain point discovery described as founder led",
+      "q": "Do you use a particular selling system or methodology?",
+      "h4": "No named methodology in use",
+      "p": "In the sales process information you provided, you confirmed that you do not currently use a named selling system or methodology. You also described your approach to uncovering customer pain points as \"No, sales are all founder led,\" which indicates sales activity is currently driven directly by you rather than through a structured methodology such as MEDDIC, Challenger, SPIN Selling or Command of the Message."
+    }
+  ],
+  "coll_data": [
+    {
+      "label": "1",
+      "title": "Public Collateral Targeting",
+      "body1": "Blog and whitepapers reference your data,",
+      "body2": "specific buyer framing could not be confirmed",
+      "q": "How targeted towards your ideal customer is your publicly available collateral?",
+      "h4": "Research content present, targeting unconfirmed",
+      "p": "Your website includes a blog (tenderalpha.com/blog), described as containing \"insights, analysis, and updates on government contracts data, trade flows, supply chain intelligence, and alternative data trends,\" and a whitepapers section (tenderalpha.com/whitepapers) described as containing \"in depth research and analysis based on TenderAlpha data feeds.\" Both suggest content built around your data and sector rather than a specific named buyer type. Third party coverage provides further public material associated with your business: The Economist's August 2026 feature uses your government contracts data within its own analysis, and the PR Newswire announcement of your November 2026 Accrete data agreement names the federal defence and civilian agency end use case for that partnership. Academic sources, including a research guide published by New York University and a paper on informs.org, cite TenderAlpha as a data source, which adds third party credibility though these are not collateral you control directly. The specific content, structure and customer framing of your blog and whitepaper pages was not available for review, so the degree to which these public assets speak directly to the challenges of your named buyer segments could not be confirmed."
+    },
+    {
+      "label": "2",
+      "title": "Shared Deck Targeting",
+      "body1": "Investor deck, not customer collateral,",
+      "body2": "strong segmentation, investor metrics throughout",
+      "q": "How targeted towards your ideal customer is the pitch deck or collateral you shared directly with us?",
+      "h4": "Built for investors, adaptable for buyers",
+      "p": "The document you shared is structured as an investment presentation for TenderAlpha's Q3 2026 funding round rather than customer facing sales collateral. It opens with headline financial metrics (2026 revenue of $6.50M, ARR growth of 117%, 2026 EBITDA of $2.0M) and sets out \"The Ask,\" a capital raise to reach \"$35M revenue and $12.3M EBITDA\" by 2030. Within the document, the product and customer section does set out clear customer segmentation, describing three buyer groups with distinct value propositions for each, for example describing \"alpha generation from trade driven signals ahead of earnings surprises\" as a benefit for investment funds. The market section includes competitor comparison matrices showing TenderAlpha against named competitors such as Panjiva, Import Genius and GovWin IQ across specific product attributes. The language throughout uses investor and financial terminology and acronyms such as G2B and B2B without expansion for a first time reader, which is appropriate for an investment audience but would need adaptation for a customer facing sales conversation. No pricing, onboarding process, or customer specific case study content built for a buyer audience was included in the document."
+    },
+    {
+      "label": "3",
+      "title": "Calls To Action",
+      "body1": "Demo button on homepage,",
+      "body2": "deck ends with general contact details only",
+      "q": "Does every asset support revenue generation rather than simply provide information?",
+      "h4": "One clear website CTA, deck lacks staged next steps",
+      "p": "The investor presentation you shared ends with a \"Thank you\" slide containing general contact details (hello@tenderalpha.com, and phone numbers for your Reston, Virginia and Sofia, Bulgaria offices) rather than a staged next step or call to action tailored to a specific type of reader. Earlier sections of the document present data and context (market sizing, competitor matrices, funding history) without an embedded call to action guiding the reader to a next step. Your website homepage includes a \"Book a demo\" call to action, which is a clear next step for a visitor (tenderalpha.com). Your whitepapers section is described as offering documents \"available as fully readable HTML documents with complete citations and downloadable PDF reports\" (tenderalpha.com/whitepapers), though whether this content includes an embedded next step, such as a contact form or gated download, was not confirmed in the research available. The specific calls to action within your blog content were also not available for review, so the extent to which your public content assets are each designed to move a reader toward a next commercial step could not be fully assessed."
+    },
+    {
+      "label": "4",
+      "title": "Market Localisation",
+      "body1": "Global framing throughout the deck,",
+      "body2": "limited UK or US specific content",
+      "q": "How localised is your collateral towards your target markets?",
+      "h4": "Two addresses, little further localisation found",
+      "p": "Your investor presentation lists two office addresses, Reston, Virginia in the United States and Sofia, Bulgaria, and states your parent entity is \"UK-registered (planned).\" Beyond these address references, the content throughout the document, including dataset coverage descriptions, market sizing and competitor analysis, is written in global terms rather than adapted specifically to UK or US buyers. The PR Newswire announcement of your Accrete data agreement, dated November 2026, relates specifically to US federal and civilian agency supply chain use cases, and The Economist's August 2026 feature, a UK based publication, cites your data in its analysis. Your LinkedIn post referencing sponsorship of Neudata's London Data Summit 2024 shows specific UK market activity. No market specific case studies, UK or US tailored messaging, or content produced in languages other than English were found in the document you shared or in the public sources reviewed. The materials present TenderAlpha's proposition in consistent global terms rather than with distinct market specific framing for the UK or US expansion markets referenced in the opportunity you described."
+    },
+    {
+      "label": "5",
+      "title": "Message Consistency",
+      "body1": "Core positioning consistent across most channels,",
+      "body2": "YouTube and podcast badly out of date",
+      "q": "Is your messaging consistent across presentations, proposals and marketing materials?",
+      "h4": "Consistent core positioning, two stale channels",
+      "p": "The core product description used in your investor presentation, \"the only entity-centric combined G2B and B2B transactional-level proprietary data,\" is echoed in your public facing language. Your about us page describes TenderAlpha as providing \"global government contracts and G2B supply chain data\" (tenderalpha.com/about-us), your LinkedIn company page describes TenderAlpha as \"a single source of truth for government contracts, trade flows, shipping activity, and company intelligence,\" and your Head of Sales, Dimitar Georgiev, describes his role on LinkedIn around \"REST API, MCP server and data feeds for trade, government contract and company data.\" Your own LinkedIn posts, including the announcement that \"The TenderAlpha MCP server is now live,\" use consistent language with your company page posts on the same topic. The Economist's August 2026 feature and the PR Newswire announcement of your November 2026 Accrete agreement both reference your government contracts and supply chain data in terms consistent with this core positioning. Your YouTube channel, \"Bizportal Co.,\" last posted content in October 2022 and has not been updated to reflect the TenderAlpha branding used consistently elsewhere, and your most recent publicly available podcast appearance also dates from 2022, so consistency across these two specific, less active channels could not be confirmed against your current messaging."
+    }
+  ],
+  "mc_data": [
+    {
+      "label": "1",
+      "title": "Channel Mix",
+      "body1": "Marketplaces, press and LinkedIn in use,",
+      "body2": "YouTube and community channels inactive",
+      "q": "Are you leveraging the most appropriate channels to reach your ideal customers?",
+      "h4": "Broad channel mix, uneven activity levels",
+      "p": "Your investor presentation sets out three channel families: alternative and corporate data marketplaces (including FactSet, Neudata, Nomad Data, ExtractAlpha, BattleFin, CarbonArc and Snowflake), government and academia marketplaces and intermediaries (Grist Mill Exchange, B/CORE and Dewey), and inbound channels (your blog, LinkedIn and Google Ads), alongside a direct enterprise sales motion. Beyond these listed channels, your business has secured earned media coverage, including a feature in The Economist in August 2026 and a PR Newswire announcement of your data agreement with Accrete in November 2026. Your data has also been cited in academic sources, including a research guide published by New York University and a paper on informs.org, which indicates a degree of third party validation outside your own marketing. Your LinkedIn post referencing sponsorship of Neudata's London Data Summit 2024 shows in person conference presence in a relevant market. Your YouTube channel, \"Bizportal Co.,\" has 20 subscribers and has not published new content since October 2022, and your most recently identified podcast appearance also dates from 2022. No evidence was found of a community, association or networking group led by a member of your team; the go to market channels described instead rely on third party marketplaces and intermediaries for distribution."
+    },
+    {
+      "label": "2",
+      "title": "Leadership Visibility",
+      "body1": "Profiles and press build a partial picture,",
+      "body2": "requires piecing together multiple sources",
+      "q": "How much of a clear picture can a prospect develop of your business and your leadership before they reach out?",
+      "h4": "Partial picture, spread across sources of varying age",
+      "p": "A prospect researching TenderAlpha would find your LinkedIn company page description (\"a single source of truth for government contracts, trade flows, shipping activity, and company intelligence\"), your about us page (tenderalpha.com/about-us), and individual LinkedIn profiles for your leadership team, including your own profile as Co-Founder and CEO, Vladimir Kuzmov as Co-Founder and CTO, and Dimitar Georgiev as Head of Sales & GTM. Your own LinkedIn activity includes posts about the TenderAlpha MCP server launch, the Neudata London Data Summit 2024 sponsorship, and welcoming Tom Baskind to the team, which gives a prospect some visibility into current company activity and your personal involvement. The Economist's August 2026 feature and the PR Newswire coverage of your Accrete agreement add third party validation a prospect could find through a general search. A 2022 podcast appearance on The Alternative Data Podcast, in which you discussed the data scene in Bulgaria and the scale of procurement data, is also available but is now several years old. Your YouTube channel has not been updated since October 2022 and remains under the earlier \"Bizportal Co.\" name. Taken together, a prospect would need to piece together information across several sources, of varying recency, to form a complete picture of your business and leadership."
+    },
+    {
+      "label": "3",
+      "title": "Campaign Execution",
+      "body1": "LinkedIn active and current into 2026,",
+      "body2": "YouTube and podcast stalled since 2022",
+      "q": "How well are you executing multi-channel campaigns driving clarity of message, continuity of story and purpose of the business?",
+      "h4": "Active current channels alongside stalled ones",
+      "p": "Your LinkedIn company page shows activity into 2026, with posts covering the TenderAlpha MCP server launch, the G2B Multi-Tier Supply Chain Feed, and the Economist feature, all using consistent TenderAlpha branded language. Your personal LinkedIn profile shows similarly current activity, including the Tom Baskind hiring announcement and the Neudata London Data Summit sponsorship post. By contrast, your YouTube channel, registered under the name \"Bizportal Co.,\" has three videos in total, the most recent published in October 2022, and has not been updated to reflect current TenderAlpha branding or messaging. Your most recently identified podcast appearance, on The Alternative Data Podcast, also dates from 2022 and focused on different subject matter, the data landscape in Bulgaria, than the G2B and B2B transactional data positioning used in your current LinkedIn and press activity. The content and currency of your blog (tenderalpha.com/blog) and whitepapers section (tenderalpha.com/whitepapers) could not be confirmed from the research available, so it is not possible to assess whether these are being kept current alongside your LinkedIn and press activity."
+    },
+    {
+      "label": "4",
+      "title": "Engagement Levels",
+      "body1": "Around 740 LinkedIn followers,",
+      "body2": "YouTube reach very limited by comparison",
+      "q": "What level of engagement are you seeing across all of your channels?",
+      "h4": "Modest digital reach, strong named client list",
+      "p": "Your LinkedIn company page shows approximately 740 followers. Your YouTube channel, \"Bizportal Co.,\" has 20 subscribers, a total of 366 views across 3 videos, and an average of 122 views per video, with the most recent video published in October 2022 and an average engagement rate of 2.48%. No follower, engagement or reach figures were available for your blog, whitepapers section, podcast appearance, or the press coverage secured in The Economist and via PR Newswire. Your investor presentation separately names a set of major clients and partners, including Moody's Analytics, Dun & Bradstreet, Interos.ai, Babel Street, Point72, Blue Owl, Man Group and Citadel, which, while not a channel engagement metric, indicates direct commercial relationships with large, well known organisations in your target segments."
+    },
+    {
+      "label": "5",
+      "title": "Funnel Touch Points",
+      "body1": "Demo button, blog and LinkedIn present,",
+      "body2": "no trial, newsletter or gated content found",
+      "q": "Are there relevant and publicly available touch points for prospects to engage with to fall into your sales funnel?",
+      "h4": "Core touch points present, limited breadth",
+      "p": "Your website's navigation structure includes an About Us page, a Blog, and a Contact section (tenderalpha.com), and your homepage includes a \"Book a demo\" call to action. Your website also includes a dedicated platform page (tenderalpha.com/platform) and a whitepapers section (tenderalpha.com/whitepapers) offering research content. Your LinkedIn company page is active and can be found by a prospect searching for your business, and your personal LinkedIn profile and those of team members such as Dimitar Georgiev provide further direct touch points. No evidence was found of other touch points such as a newsletter sign up, gated content download, event registration page, or free trial or sample dataset request, which are common additional entry points for data businesses. Your YouTube channel exists as a further touch point but has not been updated since October 2022 and has limited subscriber reach, which may make it a less effective entry point for a prospect searching for current information."
+    }
+  ],
+  "password": "TenderAlpha2026"
+}
